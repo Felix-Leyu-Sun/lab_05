@@ -1,0 +1,22 @@
+[
+    {
+        "id": 1,
+        "name": "Messi",
+        "age": 41,
+        "position": "Forward",
+        "jersey_number": 10,
+        "goals": 16,
+        "assists": 9,
+        "appearances": 20
+    },
+    {
+        "id": 3,
+        "name": "Rice",
+        "age": 30,
+        "position": "Midfielder",
+        "jersey_number": 41,
+        "goals": 7,
+        "assists": 10,
+        "appearances": 17
+    }
+]
